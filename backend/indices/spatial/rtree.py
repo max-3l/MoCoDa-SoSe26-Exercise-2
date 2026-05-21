@@ -2,7 +2,7 @@ from dataclasses import dataclass, field
 import math
 from typing import Iterable, List, Optional, Union
 
-from backend.data.models import IndexableSpatialObject, BoundingBox
+from backend.data.models import IndexableSpatialObject, BoundingBox, NDPoint
 
 import heapq
 
@@ -342,7 +342,7 @@ class RTree:
             del matches[index]
         return matches
     
-    def nearest_neighbor_query(self, point: IndexableSpatialObject) -> List[IndexableSpatialObject]:
+    def nearest_neighbor_query(self, point: NDPoint) -> List[IndexableSpatialObject]:
         """
         Return the nearest neighbors to the query point using the single-pass-algorithm.
 
