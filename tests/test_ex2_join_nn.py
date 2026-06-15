@@ -4,7 +4,7 @@ from backend.indices.spatial.rtree import RTree
 from backend.data.ndShapes import Point, LineString
 from backend.filter.spatial.join import indexed_spatial_join_synchronized_tree_traversal
 
-class TestExercise2JoinNN(unittest.TestCase):
+class TestExercise2Join(unittest.TestCase):
     def setUp(self):
         self.rtree_a = RTree(node_capacity=4)
         self.rtree_b = RTree(node_capacity=4)
