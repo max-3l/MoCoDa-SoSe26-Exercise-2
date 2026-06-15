@@ -104,7 +104,7 @@ Your task is to implement the **synchronized tree traversal algorithm** (also kn
 You can run the tests of the join only with:
 
 ```bash
-python -m unittest tests.test_ex2_join_nn.TestExercise2Join
+uv run python -m unittest tests.test_ex2_join_nn.TestExercise2Join
 ```
 
 ### Required Implementation
